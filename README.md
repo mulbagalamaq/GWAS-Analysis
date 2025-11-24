@@ -117,3 +117,15 @@ See `requirements.txt` for complete list with versions.
 - No replication cohort available; findings require independent validation
 
 **Conclusions:** I identified two robust genetic risk loci for EOPC on chromosome 18, supporting the candidate region from functional screens. The lead variant shows a strong effect size consistent with moderate-penetrance risk alleles. Future directions include replication in independent cohorts, fine-mapping to identify causal variants, functional annotation of implicated genes (PSMA8, EPG5), and investigation of gene-environment interactions.
+
+---
+
+## Acknowledgements
+
+I would like to express my sincere gratitude to **Dana Farber Cancer Institute** and the **Collins Genomics Lab** for providing this valuable learning opportunity. Special thanks to **Dr. Ryan Collins** for giving me the chance to work on this assessment and for helping me learn and refresh my skills in:
+
+- **Reproducibility** - Best practices for documenting and organizing computational analyses
+- **GWAS methodology** - Quality control, statistical modeling, and interpretation of genetic association studies
+- **Early oncogenic hits** - Understanding genetic risk factors in early-onset cancer
+
+This assessment has been an excellent opportunity to apply and strengthen my computational biology skills while contributing to important research in pancreatic cancer genetics.
